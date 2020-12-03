@@ -13,6 +13,7 @@
 **`CTRL+drag`** - Add selected area to selection.  
 **`CTRL+C`** - Copy selection.  
 **`CTRL+V`** - Paste selection at pointer.  
+**`CTRL+SHIFT+V`** - Paste from clipboard at pointer. (you can import from Amber)  
 **`CTRL+X`** - Cut selection (copy & delete).  
 **`DEL`** - Delete selection.  
 
